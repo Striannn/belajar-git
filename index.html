@@ -3,20 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio Pertamaku</title>
+  <title>Portofolio [Nama Kamu]</title>
   <style>
-    body { font-family: sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { color: #0969da; }
-    .tag { display: inline-block; background: #eef4ff; color: #0969da; padding: 4px 10px; border-radius: 6px; font-size: 0.9rem; margin-right: 6px; }
+    body { font-family: sans-serif; max-width: 680px; margin: 56px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    h1 { color: #0969da; margin-bottom: 8px; }
+    h2 { margin-top: 36px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; font-size: 1.25rem; }
+    .tag { display: inline-block; background: #eef4ff; color: #0969da; padding: 4px 10px; border-radius: 6px; font-size: 0.85rem; margin-right: 6px; }
+    .project-card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+    .project-card h3 { margin: 0 0 6px 0; font-size: 1.05rem; }
+    .project-card p { margin: 0 0 8px 0; color: #555; font-size: 0.95rem; }
+    .project-card a, .contact-links a { color: #0969da; text-decoration: none; font-weight: 500; }
+    .project-card a:hover, .contact-links a:hover { text-decoration: underline; }
+    .contact-links { display: flex; gap: 16px; flex-wrap: wrap; padding: 0; list-style: none; }
   </style>
 </head>
 <body>
-  <h1>Halo, aku [Nama Kamu]</h1>
-  <p>Halaman ini adalah proyek pertamaku yang dikelola pakai Git dan tayang gratis lewat GitHub Pages.</p>
-  <p>
-    <span class="tag">Git</span>
-    <span class="tag">GitHub</span>
-    <span class="tag">HTML</span>
-  </p>
+  <header>
+    <h1>Halo, aku Rainer</h1>
+    <p>Mahasiswa Teknik Elektro yang sedang membangun portofolio coding, simulasi, dan proyek teknik di GitHub.</p>
+    <p>
+      <span class="tag">Git</span>
+      <span class="tag">GitHub</span>
+      <span class="tag">HTML</span>
+      <span class="tag">Python</span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Daftar Proyek</h2>
+
+    <div class="project-card">
+      <h3>Latihan Dasar Git & GitHub</h3>
+      <p>Repositori latihan 7 hari mulai dari instalasi, branching, hingga rilis halaman web statis di GitHub Pages.</p>
+      <a href="https://github.com/[username-kamu]/belajar-git" target="_blank">Lihat repositori</a>
+    </div>
+
+    <div class="project-card">
+      <h3>[Nama Proyek Berikutnya]</h3>
+      <p>[Deskripsi singkat 1 sampai 2 kalimat tentang proyek atau tugas kuliah yang ingin kamu tampilkan.]</p>
+      <a href="https://github.com/[username-kamu]/[nama-repo]" target="_blank">Lihat repositori</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kontak</h2>
+    <ul class="contact-links">
+      <li><a href="https://github.com/[username-kamu]" target="_blank">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/[username-linkedin]" target="_blank">LinkedIn</a></li>
+      <li><a href="mailto:emailkamu@gmail.com">Email</a></li>
+    </ul>
+  </section>
 </body>
 </html>
